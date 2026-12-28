@@ -13,7 +13,7 @@
 #    limitations under the License.
 """Defines the client object used to establish virtual pfSense shell connections."""
 
-__version__ = "2.2.4"
+__version__ = "2.2.5"
 
 import datetime
 import html
