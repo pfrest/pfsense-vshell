@@ -6,9 +6,18 @@ updates:
       interval: "monthly"
     reviewers:
       - "jaredhendrickson13"
+    groups:
+      pip:
+        patterns:
+            - "*"
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
       interval: "monthly"
     reviewers:
       - "jaredhendrickson13"
+    groups:
+      github-actions:
+        patterns:
+            - "*"
+    
